@@ -33,7 +33,7 @@
 
 ## 运行环境
 
-- Python 3.13（其他较新版本也可以尝试）
+- Python 3.13
 - pygame-ce
 
 ## 安装与运行
@@ -41,5 +41,5 @@
 ### 1. 克隆项目
 
 ```bash
-git clone https://github.com/你的用户名/maze-game.git
+git clone https://github.com/HUANGYUXIIIII/maze-game.git
 cd maze-game
